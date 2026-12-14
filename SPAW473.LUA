@@ -42,4 +42,4 @@ else
 
 end
 
-loadstring(game:HttpGet("https://raw.githubusercontent.com/Johnnyissocoollol/Projects/refs/heads/main/mm2morefx.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Johnnyissocoollol/Projects/refs/heads/main/mm2scripa.lua"))()
